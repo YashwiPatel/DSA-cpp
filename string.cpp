@@ -536,3 +536,16 @@ int main(){
     cout<<str<<endl;
     return 0;
 }*/
+//reverse the word
+#include<iostream>
+#include<string>
+using namespace std;
+int main(){
+    string str;
+    cout<<"enter the strin: ";
+    getline(cin,str);
+
+    int start=0;
+
+
+}

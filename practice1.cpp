@@ -194,7 +194,7 @@ int main(){
 }*/
 
 // string practice
-#include<iostream>
+/*#include<iostream>
 #include<algorithm>
 using namespace std;
 int main(){
@@ -212,5 +212,117 @@ int main(){
     }
     cout<<str;
     return 0;
-}
+}*/
 
+//revrse the order of words
+/*#include<iostream>
+#include<string>
+using namespace std;
+
+int main(){
+    string str;
+    cout << "enter the string: ";
+    getline(cin, str);
+
+    int pos=str.rfind(' ');
+    while(pos != string::npos){
+        cout<<str.substr(pos+1)<<" ";
+        int previous=str.rfind(' ', pos-1);
+        if(previous==string::npos){
+            cout<<str.substr(0, pos);
+            break;
+        }
+        pos=previous;
+    }
+
+    return 0;
+}*/
+/*#include <iostream>
+#include <string>
+using namespace std;
+int main() {
+    string str1, str2;
+
+    cout<<"Enter first string: ";
+    getline(cin, str1);
+
+    cout<<"Enter second string: ";
+    getline(cin, str2);
+
+    int i = 0;
+    int j = 0;
+
+    while (i<str1.length() && j<str2.length()) {
+        if (str1[i]==str2[j]) {
+            i++;
+        }
+        j++;
+    }
+
+    if(i==str1.length()) {
+        cout<<"Yes, it is a subsequence";
+    }
+    else{
+        cout<<"No, it is not a subsequence";
+    }
+    return 0;
+}*/
+
+/*#include <iostream>
+#include <string>
+using namespace std;
+int main() {
+    string str;
+    cout<<"Enter the string: ";
+    getline(cin,str);
+
+    int end=str.length();
+
+    while (end>0) {
+        int pos=str.rfind(' ', end - 1);
+
+        if (pos==string::npos) {
+            cout<<str.substr(0,end);
+            break;
+        }
+
+        cout<<str.substr(pos+1,end-pos-1)<<" ";
+
+        end=pos;
+    }
+    return 0;
+}*/
+#include<iostream>
+using namespace std;
+
+int main() {
+    int matrix[3][3];
+    int rows = 3;
+    int columns = 3;
+
+    int min = 99999;
+    int min_row = 0;
+
+    for(int i = 0; i < rows; i++) {
+        for(int j = 0; j < columns; j++) {
+            cin >> matrix[i][j];
+        }
+    }
+
+    for(int i = 0; i < rows; i++) {
+        int sum = 0;
+
+        for(int j = 0; j < columns; j++) {
+            sum = sum + matrix[i][j];
+        }
+
+        if(sum < min) {
+            min = sum;
+            min_row = i;
+        }
+    }
+
+    cout << "The minimum row sum is: " << min << endl;
+    cout << "The row index is: " << min_row << endl;
+
+    return 0;

@@ -12,16 +12,17 @@ int main(){
     }
     return 0;
 }*/
+
 // sum of all elements
 /*#include<iostream>
 using namespace std ;
 int main(){
     int arr[5];
     cout<<"enter the value:";
-    int sum =0;
     for(int i=0;i<5;i++){
         cin>>arr[i];
     }
+    int sum =0;
     for(int i=0;i<5;i++){
         sum=sum+arr[i];
         cout<<sum<<" ";
@@ -113,7 +114,7 @@ int main(){
 using namespace std;
 int main(){
     int arr[5];
-    cout<<"Enther the 5 values:";
+    cout<<"Enter the 5 values:";
     int sum=0;
    
     for(int i=0;i<5;i++){
@@ -157,6 +158,7 @@ int main(){
     cout<<"the difeerence is : "<<difference;
     return 0;
 }*/
+
 //Reverse an Array.
 /*#include<iostream>
 #include<algorithm>
@@ -215,6 +217,7 @@ int main(){
         cout<<"the count of the negative elemnet:"<< negative_count<<endl;
         return 0;
     }*/
+
 // second largest elemnt
 /*#include<iostream>
 using namespace std;
@@ -275,6 +278,7 @@ int main(){
     else{cout<<"not sorted";}
     return 0;
 }*/
+
 // removal of duplicates in an array
 /*#include<iostream>
 using namespace std;
